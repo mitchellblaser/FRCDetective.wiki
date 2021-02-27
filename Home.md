@@ -1,4 +1,4 @@
-<img src="https://github.com/mitchellblaser/FRCDetective/blob/main/Readme/logo.png?raw=true" width="200" align=center/>
+<p align="center"><img src="https://github.com/mitchellblaser/FRCDetective/blob/main/Readme/logo.png?raw=true" width="200" align=center/></p>
 
 ### <p align=center>Welcome to the FRCDetective wiki! </p>
 
