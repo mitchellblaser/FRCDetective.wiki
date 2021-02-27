@@ -1,6 +1,6 @@
-<img src="https://github.com/mitchellblaser/FRCDetective/blob/main/Readme/logo.png?raw=true" style="zoom:25%;" />
+<img src="https://github.com/mitchellblaser/FRCDetective/blob/main/Readme/logo.png?raw=true" style="zoom:15%;" />
 
-###### <p align=center>Welcome to the FRCDetective wiki! </p>
+### <p align=center>Welcome to the FRCDetective wiki! </p>
 
 As we are currently under heavy development, most of the resources you'll find here are mainly useful for technical reference as opposed to a user guide or manual. 
 
