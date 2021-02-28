@@ -20,9 +20,7 @@ Unlike the server, the client application is written in C# and Xamarin, and can 
 
 [Synchronisation](#synchronisation)
 
-
-
-
+<br><br>
 
 #### **<u>System Byte Reference</u>**
 
@@ -32,23 +30,20 @@ Unlike the server, the client application is written in C# and Xamarin, and can 
 |                         | `'RECV_DC'` | Server is asking the client to disconnect from the socket.   |
 |                         | `'RECV_ER'` | Server encountered an error (mainly for hashing). The server will now wait for the client to send the data again. |
 | Server Instructions     | `'N'`       |                                                              |
-|                         | `'D'`       |                                                              |
+|                         | `'D'`       | Server Streaming Round Data to Client.                       |
+|                         | `'Z'`       | No data available to stream to client.                       |
 | Client Status Responses | `RECV_OK`   | Recieved data and ready to continue processing.              |
 | Client Instructions     | `'L'`       |                                                              |
 |                         | `'R'`       |                                                              |
 |                         | `'S'`       |                                                              |
 
-
-
-
+<br><br>
 
 #### **<u>Data Storage and File Structure</u>**
 
 On both the server and the client, each round is stored in local storage, and can be referenced with a key, which follows the format: `[division(1)]-[roundtype(1)]-[roundnumber(3)]-[teamnumber(5)]`  *(where the number enclosed is string size)*
 
-
-
-
+<br><br>
 
 #### **<u>Synchronisation</u>**
 
